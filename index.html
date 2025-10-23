@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio profissional de {{NOME_PESSOA}} - Desenvolvedor e Designer. Veja meus projetos e serviços.">
+    <meta name="theme-color" content="#0a0e27">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="{{NOME_PESSOA}} - Portfólio Profissional">
+    <meta property="og:description" content="Desenvolvedor e Designer criando soluções web modernas e inovadoras.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://seu-usuario.github.io/portfolio-site/">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=Portfolio">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{NOME_PESSOA}} - Portfólio Profissional">
+    <meta name="twitter:description" content="Desenvolvedor e Designer criando soluções web modernas.">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630?text=Portfolio">
+    
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "{{NOME_PESSOA}}",
+        "url": "https://seu-usuario.github.io/portfolio-site/",
+        "jobTitle": "Desenvolvedor Web e Designer",
+        "sameAs": [
+            "https://linkedin.com/in/seu-perfil",
+            "https://github.com/seu-usuario"
+        ]
+    }
+    </script>
+    
+    <title>{{NOME_PESSOA}} - Portfólio Profissional</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%2364FFDA'>&lt;/&gt;</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Navegação principal">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Voltar ao topo">{{NOME_PESSOA}}</a>
+            <ul class="nav-menu">
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#projetos" class="nav-link">Projetos</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="starfield" class="starfield-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">Transformando Ideias em Código</h1>
+            <p class="hero-subtitle">Desenvolvedor Web e Designer criando experiências digitais modernas e inovadoras</p>
+            <a href="#projetos" class="cta-button" aria-label="Ver meus projetos">Ver Projetos</a>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="section about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Olá! Sou {{NOME_PESSOA}}, um desenvolvedor web apaixonado por criar soluções digitais elegantes e funcionais. Com experiência em {{SERVICO_PRINCIPAL}}, trabalho para transformar ideias em produtos reais que geram impacto.</p>
+                    <p>Minha abordagem combina design moderno com código limpo e performático, sempre focando na experiência do usuário.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/300x300?text=Avatar" alt="Foto de {{NOME_PESSOA}}" class="avatar">
+                </div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">💻</span>
+                    <h3>Frontend</h3>
+                    <p>HTML5, CSS3, JavaScript Vanilla</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">🎨</span>
+                    <h3>Design</h3>
+                    <p>UI/UX, Prototipagem, Wireframes</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">⚡</span>
+                    <h3>Performance</h3>
+                    <p>Otimização, SEO, Lighthouse</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">🔧</span>
+                    <h3>Backend</h3>
+                    <p>Node.js, APIs, Bancos de Dados</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">📱</span>
+                    <h3>Responsivo</h3>
+                    <p>Mobile-first, Cross-browser</p>
+                </div>
+                <div class="skill-card">
+                    <span class="skill-icon">🚀</span>
+                    <h3>Deployment</h3>
+                    <p>GitHub Pages, Vercel, Netlify</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="section services">
+        <div class="container">
+            <h2 class="section-title">Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Landing Pages</h3>
+                    <p>Páginas de alta conversão otimizadas para vendas e captação de leads com design moderno.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Sites Institucionais</h3>
+                    <p>Presença online profissional para sua empresa com SEO e responsividade garantidos.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Lojas Online</h3>
+                    <p>E-commerce simples e eficiente com carrinho de compras e integração de pagamentos.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Web Apps</h3>
+                    <p>Aplicações web interativas e dinâmicas com funcionalidades avançadas.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Consultoria</h3>
+                    <p>Orientação estratégica para otimizar sua presença digital e resultados.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Manutenção</h3>
+                    <p>Suporte contínuo, atualizações e melhorias para seu site ou aplicação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos Section -->
+    <section id="projetos" class="section projects">
+        <div class="container">
+            <h2 class="section-title">Projetos Recentes</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+1" alt="Projeto 1">
+                    <div class="project-info">
+                        <h3>E-commerce Moderno</h3>
+                        <p class="project-stack">React, Node.js, MongoDB</p>
+                        <p>Plataforma de vendas com sistema de pagamento integrado e painel administrativo.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Ver demo do projeto">Demo</a>
+                            <a href="#" class="project-link" aria-label="Ver código no GitHub">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+2" alt="Projeto 2">
+                    <div class="project-info">
+                        <h3>Dashboard Analytics</h3>
+                        <p class="project-stack">Vue.js, Firebase, Chart.js</p>
+                        <p>Painel de análise em tempo real com gráficos interativos e relatórios automáticos.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Ver demo do projeto">Demo</a>
+                            <a href="#" class="project-link" aria-label="Ver código no GitHub">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+3" alt="Projeto 3">
+                    <div class="project-info">
+                        <h3>App de Tarefas</h3>
+                        <p class="project-stack">HTML5, CSS3, JavaScript</p>
+                        <p>Aplicação de gerenciamento de tarefas com sincronização em nuvem e notificações.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Ver demo do projeto">Demo</a>
+                            <a href="#" class="project-link" aria-label="Ver código no GitHub">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+4" alt="Projeto 4">
+                    <div class="project-info">
+                        <h3>Landing Page SaaS</h3>
+                        <p class="project-stack">Next.js, Tailwind, Stripe</p>
+                        <p>Página de vendas para produto SaaS com integração de pagamento recorrente.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Ver demo do projeto">Demo</a>
+                            <a href="#" class="project-link" aria-label="Ver código no GitHub">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+5" alt="Projeto 5">
+                    <div class="project-info">
+                        <h3>Portfólio 3D</h3>
+                        <p class="project-stack">Three.js, WebGL, Blender</p>
+                        <p>Portfólio interativo com elementos 3D e animações imersivas.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Ver demo do projeto">Demo</a>
+                            <a href="#" class="project-link" aria-label="Ver código no GitHub">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://via.placeholder.com/400x250?text=Projeto+6" alt="Projeto 6">
+                    <div class="project-info">
+                        <h3>API REST Escalável</h3>
+                        <p class="project-stack">Node.js, Express, PostgreSQL</p>
+                        <p>API robusta e escalável com autenticação JWT e documentação Swagger.</p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="Ver demo do projeto">Demo</a>
+                            <a href="#" class="project-link" aria-label="Ver código no GitHub">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="section contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <form class="contact-form" action="mailto:{{EMAIL}}" method="POST" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Nome</label>
+                        <input type="text" id="name" name="name" required aria-label="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required aria-label="Seu e-mail">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" required aria-label="Sua mensagem"></textarea>
+                    </div>
+                    <button type="submit" class="cta-button" aria-label="Enviar mensagem">Enviar Mensagem</button>
+                </form>
+                
+                <div class="contact-info">
+                    <h3>Outras Formas de Contato</h3>
+                    <div class="contact-methods">
+                        <a href="https://wa.me/55{{WHATSAPP}}?text=Olá%20{{NOME_PESSOA}},%20gostaria%20de%20conversar%20sobre%20um%20projeto" class="contact-method" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensagem via WhatsApp">
+                            <span class="method-icon">💬</span>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="mailto:{{EMAIL}}" class="contact-method" aria-label="Enviar e-mail">
+                            <span class="method-icon">✉️</span>
+                            <span>E-mail</span>
+                        </a>
+                        <a href="https://linkedin.com/in/seu-perfil" class="contact-method" target="_blank" rel="noopener noreferrer" aria-label="Visitar perfil no LinkedIn">
+                            <span class="method-icon">💼</span>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/seu-usuario" class="contact-method" target="_blank" rel="noopener noreferrer" aria-label="Visitar perfil no GitHub">
+                            <span class="method-icon">🔗</span>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 {{NOME_PESSOA}}. Todos os direitos reservados.</p>
+            <p>Desenvolvido com <span class="heart">❤️</span> e muito código.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
